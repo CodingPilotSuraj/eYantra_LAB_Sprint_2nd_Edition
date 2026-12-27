@@ -439,7 +439,7 @@ void loop() {
     Serial.println(rightSpeed);   
   }
 
-  delay(5);
+  delay(10);
 }
 
 
